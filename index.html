@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upliance Analytics Dashboard</title>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h2>Data Analytics Assignment</h2>
+
+  <label>Time Granularity:</label>
+  <select id="granularity">
+    <option value="daily">Daily</option>
+    <option value="weekly">Weekly</option>
+    <option value="monthly">Monthly</option>
+  </select>
+   <label>Data View:</label>
+  <select id="view">
+    <option value="orders">Orders</option>
+    <option value="sessions">Sessions</option>
+    <option value="calls">Calls</option>
+  </select>
+
+  <canvas id="chart" width="800" height="400"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
